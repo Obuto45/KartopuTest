@@ -24,3 +24,7 @@ _referans/
 # Python önbelleği
 __pycache__/
 ses_adaylari/
+
+# Ruflo eklentisinin yerel durum dosyaları
+.claude/proven-config.json
+.claude/.proven-config-version
